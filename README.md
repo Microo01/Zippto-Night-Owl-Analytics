@@ -157,3 +157,65 @@ To transform operational and experimental data into evidence-based business reco
 
 ---
 **ZIPTTO NIGHT OWL ANALYTICS PROJECT**
+
+
+## Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Microo01/Zippto-Night-Owl-Analytics.git
+cd Zippto-Night-Owl-Analytics
+```
+
+### 2. Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Add the Dataset
+
+Obtain the authorized competition datasets and arrange them as follows:
+
+- data/raw/orders.csv
+- data/raw/stores.csv
+- data/raw/customers.csv
+- data/raw/riders.csv
+- data/raw/experiment_assignment.csv
+- data/raw/cost_rider_by_hour.csv
+- data/raw/cost_sheet.json
+
+### 5. Clean the Data
+
+```bash
+python src/clean_data.py
+```
+
+### 6. Build the Database
+
+```bash
+python src/load_database.py
+```
+
+### 7. Launch the Dashboard
+
+```bash
+streamlit run dashboard/app.py
+```
+
+The dashboard will open in your browser.
+
+**Note:** Competition datasets and generated database files are excluded from this public repository.
