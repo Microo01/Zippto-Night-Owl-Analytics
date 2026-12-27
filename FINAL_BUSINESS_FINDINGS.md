@@ -2,7 +2,8 @@
 ## Business Analysis & Experiment Evaluation
 
 **Project:** Night Owl Free Delivery Experiment
-**Analysis period:** 28 September 2026 – 22 November 2026
+**Experiment analysis period:** 28 September 2026 – 22 November 2026
+**Operational dataset coverage:** 3 August 2026 – 22 November 2026
 **Analysis type:** Customer Behaviour, Experiment Evaluation & Contribution Margin Analysis
 
 ---
@@ -67,7 +68,7 @@ The analysis uses 42,000 assigned customers: 20,902 Control and 21,098 Free Deli
 
 # 5. Key Business Findings
 
-## 5.1 Order and Revenue Analysis
+## 5.1 Order and Revenue Analysis (Full Dataset: 3 August–22 November 2026)
 
 | Metric | Night | Day |
 |---|---:|---:|
@@ -151,17 +152,25 @@ Welch's independent two-sample t-test was used to compare customer-level changes
 
 | Metric | Difference in favour of Free Delivery | p-value |
 |---|---:|---:|
-| Order change/customer | +0.1358 | 0.00000438 |
-| Net GMV change/customer | +₹83.30 | 0.00000217 |
+| Order change/customer | +0.1358 | 4.408 × 10⁻⁶ |
+| Net GMV change/customer | +₹83.30 | 2.169 × 10⁻⁶ |
 
 Both comparisons were statistically significant at the 5% significance level.
 
 The 95% confidence intervals were:
 
-- Order change: +0.0779 to +0.1937 orders/customer.
-- Net GMV change: +₹48.84 to +₹117.76/customer.
+- Order change: +0.0778 to +0.1937 orders/customer.
+- Net GMV change: +₹48.84 to +₹117.77/customer.
 
 These results provide strong evidence of a positive difference in customer-level delivered-order activity and net GMV change.
+
+A separate customer-level comparison of contribution per assigned customer found a statistically significant decline for Free Delivery:
+
+| Metric | Difference (Free Delivery − Control) | p-value | 95% confidence interval |
+|---|---:|---:|---:|
+| Contribution/customer | −₹14.45 | 3.8996 × 10⁻⁶ | −₹20.58 to −₹8.31 |
+
+This confirms that the increase in delivered-order activity and net GMV did not translate into higher contribution per assigned customer.
 
 # 8. Contribution Margin Analysis
 
@@ -222,7 +231,7 @@ The objective should be to increase customer activity without sacrificing sustai
 4. Fixed night-store cost is allocated proportionally across experiment-group orders within each store-night.
 5. The contribution model assumes the supplied cost-sheet parameters are applicable throughout the analysis period.
 6. The treatment effect should be interpreted in light of the experiment assignment design and the available data.
-7. The statistical tests use rounded customer-level summary statistics; final publication should ideally use full-precision customer-level results.
+7. Statistical tests were conducted using customer-level observations. Reported results are rounded for presentation; calculations used full-precision values.
 8. Refund treatment and delivery-fee treatment should be validated against the competition's accounting definitions.
 
 # 12. Conclusion
@@ -234,39 +243,3 @@ Although Free Delivery shows statistically significant improvements in delivered
 Therefore, the best business direction is not simply to maximise orders. Zippto should focus on profitable customer growth through targeted incentives, improved delivery economics and further experimentation.
 
 **Final takeaway: Growth matters, but sustainable contribution matters more.**
-
-
-# 11. Statistical Validation of Free Delivery Experiment
-
-The experiment included 42,000 assigned customers.
-
-Welch's independent two-sample t-tests were conducted
-using customer-level observations.
-
-### Results
-
-| Metric | Difference (Free Delivery - Control) | P-value |
-|---|---:|---:|
-| Order change per customer | +0.136 | 0.00000441 |
-| Net GMV change per customer | +₹83.30 | 0.00000217 |
-| Contribution per customer | -₹14.45 | 0.00000390 |
-
-### Contribution Confidence Interval
-
-95% Confidence Interval: -₹20.58 to -₹8.31.
-
-### Interpretation
-
-Free Delivery produced a statistically significant
-increase in customer order activity and net GMV.
-
-However, contribution per assigned customer declined
-by approximately ₹14.45.
-
-The results suggest that the current Free Delivery
-strategy increases demand but does not improve
-customer-level contribution.
-
-The business should evaluate targeted free-delivery
-eligibility, minimum basket thresholds, and delivery
-cost controls before scaling the policy.
