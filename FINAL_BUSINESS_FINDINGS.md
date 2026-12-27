@@ -243,3 +243,38 @@ Although Free Delivery shows statistically significant improvements in delivered
 Therefore, the best business direction is not simply to maximise orders. Zippto should focus on profitable customer growth through targeted incentives, improved delivery economics and further experimentation.
 
 **Final takeaway: Growth matters, but sustainable contribution matters more.**
+
+
+# CFO MEMO — ZIPTTO NIGHT OWL
+**To:** Chief Financial Officer, Zippto  
+**Subject:** Financial Evaluation of the Night Owl Free Delivery Experiment  
+**Period:** 28 September – 22 November 2026
+
+## Executive Decision
+
+**Recommendation: Do not roll out unconditional Free Delivery.** The experiment improved customer activity and net GMV, but reduced contribution profitability.
+
+## Financial Findings
+
+- Free Delivery generated **88,625 delivered orders**, compared with 85,101 in Control.
+- Net GMV change per assigned customer was approximately **₹83.30 higher** under Free Delivery.
+- Contribution after allocated night-store costs was ₹63.71 lakh for Free Delivery versus ₹66.14 lakh for Control.
+- Contribution per assigned customer declined from **₹316.41 to ₹301.97**, a reduction of ₹14.45.
+- Contribution per order declined from ₹77.72 to ₹71.89.
+- The contribution/customer difference was statistically significant (p = 0.00000390).
+
+## Financial Interpretation
+
+The increase in delivered-order activity did not compensate for lower delivery-fee revenue and higher allocated operating costs. Free Delivery therefore generated incremental activity without improving contribution economics.
+
+## Recommended Actions
+
+1. Avoid a universal Free Delivery rollout.
+2. Test targeted promotions for selected customer segments.
+3. Evaluate minimum basket-value thresholds.
+4. Monitor contribution per order and per assigned customer alongside GMV.
+5. Run further controlled experiments before scaling.
+
+## Final CFO Recommendation
+
+Prioritise profitable customer growth over order-volume growth. Any expansion of Free Delivery should be conditional on demonstrating positive incremental contribution after all relevant operating costs.
